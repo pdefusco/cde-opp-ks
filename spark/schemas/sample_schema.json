@@ -1,0 +1,20 @@
+{
+  "dataset": "transactions",
+  "description": "Placeholder schema for the POC. Replace with the customer's real CSV layout once shared (TBD-SCHEMA).",
+  "csv_options": {
+    "header": "true",
+    "sep": ",",
+    "quote": "\"",
+    "encoding": "UTF-8"
+  },
+  "business_key": ["txn_id"],
+  "columns": [
+    {"name": "txn_id",     "type": "string",        "nullable": false, "regex": "^TXN[0-9]{8}$"},
+    {"name": "account_id", "type": "string",        "nullable": false, "regex": "^ACC[0-9]{6}$"},
+    {"name": "txn_ts",     "type": "timestamp",     "nullable": false, "format": "yyyy-MM-dd HH:mm:ss"},
+    {"name": "amount",     "type": "decimal(18,2)", "nullable": false, "min": -1000000, "max": 1000000},
+    {"name": "currency",   "type": "string",        "nullable": false, "allowed": ["USD", "EUR", "GBP", "CAD"]},
+    {"name": "merchant",   "type": "string",        "nullable": true},
+    {"name": "status",     "type": "string",        "nullable": false, "allowed": ["APPROVED", "DECLINED", "PENDING", "REVERSED"]}
+  ]
+}

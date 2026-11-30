@@ -1,0 +1,13 @@
+# CDE Airflow python environment (uploaded as an "airflow-python-env" resource, see cde/setup.sh).
+# Pin versions to what is compatible with the Airflow version of the customer's CDE Private Cloud release,
+# using the matching Airflow constraints file:
+#   https://raw.githubusercontent.com/apache/airflow/constraints-<AIRFLOW_VERSION>/constraints-3.<PY>.txt
+# CDEJobRunOperator ships with CDE and is NOT listed here.
+
+apache-airflow-providers-ssh            # Scenario 2: run scripts on the edge node (and Windows OpenSSH, if used)
+apache-airflow-providers-sftp           # optional: file pulls/pushes over SFTP
+apache-airflow-providers-microsoft-winrm  # TBD-WIN-CONN: PowerShell/robocopy on the Windows server (pulls pywinrm)
+apache-airflow-providers-samba          # TBD-WIN-CONN: SMB share list/move/delete (pulls smbprotocol)
+apache-airflow-providers-microsoft-mssql  # verify_load checks against SQL Server (pulls pymssql)
+apache-airflow-providers-common-sql
+apache-airflow-providers-http           # optional: NiFi REST API calls from Airflow (pull-mode trigger)
