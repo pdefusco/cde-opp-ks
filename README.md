@@ -32,5 +32,4 @@ edge_node/               Scenario 2 edge-node scripts (stand-ins for the custome
 sql/ddl.sql              target, staging and audit tables
 sample_data/             synthetic CSV generator with deliberate bad rows
 cde/setup.sh             cde CLI deployment
-tests/                   DAG integrity tests
 ```

@@ -1,8 +1,0 @@
-# Local test environment only (Python 3.10-3.12). Match the Airflow version of the customer's CDE release.
-apache-airflow==2.10.5
-apache-airflow-providers-ssh
-apache-airflow-providers-microsoft-winrm
-apache-airflow-providers-samba
-apache-airflow-providers-microsoft-mssql
-apache-airflow-providers-common-sql
-pytest

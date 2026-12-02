@@ -1,7 +1,6 @@
 .venv/
 __pycache__/
 *.pyc
-.pytest_cache/
 jars/
 spark-warehouse/
 metastore_db/
